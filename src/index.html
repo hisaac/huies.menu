@@ -16,220 +16,237 @@
 
 <body>
 	<header>
-		<section>
-			<h1>Huie's Chow Mein</h1>
-			<h2>Cantonese & Szechuan Foods</h2>
-			<h2>許炒麵</h2>
-		</section>
+		<div class="masthead">
+			<img src="dragon.jpg" width="410" height="621" alt="">
+			<div>
+				<p lang="zh-Hant">許炒麵</p>
+				<h1>Huie’s<br> Chow Mein</h1>
+				<p>Cantonese &amp; Szechuan Foods</p>
+			</div>
+			<img src="dragon.jpg" width="410" height="621" alt="">
+		</div>
 
-		<section>
-			<p>
-				Huie's is a local favorite restaurant located in the Hale neighborhood of South Minneapolis, MN.
-			</p>
-
-			<aside>
-				<strong>⚠️ Important Note</strong><br>
-				<strong>Huie's does not accept credit cards. They accept cash or check only.</strong>
-			</aside>
-		</section>
+		<div class="details">
+			<address>
+				<a href="https://maps.apple.com/?q=5358+Chicago+Avenue+South,+Minneapolis,+MN+55417">
+					5358 Chicago Avenue South<br>
+					Minneapolis, MN 55417
+				</a>
+			</address>
+			<div class="order">
+				<a href="tel:6128245354">(612) 824-5354</a>
+				<strong>Cash or check only</strong>
+			</div>
+			<div class="hours">
+				<p>Mon 11am–midnight</p>
+				<p>Tue–Sat 11am–8pm</p>
+				<p>Sun closed</p>
+			</div>
+		</div>
 	</header>
 
-	<main>
-		<section id="menu">
-			<h2>Menu</h2>
+	<main id="menu">
+		<h2>Takeout Menu</h2>
+		<nav aria-label="Menu categories">
+			<a href="#appetizers">Appetizers</a>
+			<a href="#soup">Soup</a>
+			<a href="#egg-foo-young">Egg Foo Young</a>
+			<a href="#fried-rice">Fried Rice</a>
+			<a href="#chow-mein">Chow Mein</a>
+			<a href="#lo-mein">Lo Mein</a>
+			<a href="#vegetables">Vegetables</a>
+			<a href="#chicken">Chicken</a>
+			<a href="#pork">Pork</a>
+			<a href="#beef">Beef</a>
+			<a href="#shrimp">Shrimp</a>
+			<a href="#special-combo">Special Combo</a>
+			<a href="#beverages">Beverages</a>
+		</nav>
+		<p class="note"><strong><img class="pepper" src="pepper.svg" alt=""> Spicy</strong> · Call for current prices</p>
 
-			<p>
-				<strong>Huie's recently taped over the prices on their menu, so they've been omitted here.</strong>
-			</p>
+		<div class="categories">
+			<section id="appetizers">
+				<h3>Appetizers</h3>
+				<ul>
+					<li>Egg Roll or Vegetable Roll (2)</li>
+					<li>Cheese or Meat Wonton (8)</li>
+					<li>Fried Chicken Wings (8)</li>
+					<li>Butterfly Shrimp (8)</li>
+					<li>Combination Platter (2 Egg Rolls, 4 Wings, 4 Wontons)</li>
+					<li>Fried or Steamed Dumplings (6)</li>
+				</ul>
+			</section>
 
-			<h3>Appetizers</h3>
-			<ul>
-				<li>Egg Roll or Vegetable Roll (2)</li>
-				<li>Cheese or Meat Wonton (8)</li>
-				<li>Fried Chicken Wings (8)</li>
-				<li>Butterfly Shrimp (8)</li>
-				<li>Combination Platter (2 Egg Rolls, 4 Wings, 4 Wontons)</li>
-				<li>Fried or Steamed Dumplings (6)</li>
-			</ul>
+			<section id="soup">
+				<h3>Soup</h3>
+				<ul>
+					<li>Wonton</li>
+					<li>Chicken Rice</li>
+					<li>Egg Drop</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Hot & Sour</li>
+				</ul>
+			</section>
 
-			<h3>Soup</h3>
-			<ul>
-				<li>Wonton</li>
-				<li>Chicken Rice</li>
-				<li>Egg Drop</li>
-				<li>🌶 Hot & Sour</li>
-			</ul>
+			<section id="egg-foo-young">
+				<h3>Egg Foo Young</h3>
+				<ul>
+					<li>Pork</li>
+					<li>Chicken</li>
+					<li>Shrimp</li>
+					<li>Vegetable</li>
+					<li>House Special (Pork, Chicken, Shrimp, and Vegetable)</li>
+				</ul>
+			</section>
 
-			<h3>Egg Foo Young</h3>
-			<ul>
-				<li>Pork</li>
-				<li>Chicken</li>
-				<li>Shrimp</li>
-				<li>Vegetable</li>
-				<li>House Special (Pork, Chicken, Shrimp, and Vegetable)</li>
-			</ul>
+			<section id="fried-rice">
+				<h3>Fried Rice</h3>
+				<ul>
+					<li>Chicken</li>
+					<li>Roast Pork</li>
+					<li>Beef</li>
+					<li>Shrimp</li>
+					<li>Vegetable</li>
+					<li>House Special (Pork, Chicken, Shrimp, and Vegetable)</li>
+				</ul>
+			</section>
 
-			<h3>Fried Rice</h3>
-			<ul>
-				<li>Chicken</li>
-				<li>Roast Pork</li>
-				<li>Beef</li>
-				<li>Shrimp</li>
-				<li>Vegetable</li>
-				<li>House Special (Pork, Chicken, Shrimp, and Vegetable)</li>
-			</ul>
+			<section id="chow-mein">
+				<h3>Chow Mein</h3>
+				<ul>
+					<li>Plain</li>
+					<li>Chop Suey</li>
+					<li>Cashew</li>
+					<li>Subgum</li>
+					<li>Mushroom</li>
+					<li>Chicken</li>
+					<li>Chicken Subgum</li>
+					<li>Chicken Mushroom</li>
+					<li>Beef</li>
+					<li>Beef Subgum</li>
+					<li>Shrimp</li>
+					<li>Shrimp Subgum</li>
+					<li>Vegetable</li>
+					<li>Huie's Special</li>
+				</ul>
+			</section>
 
-			<h3>Chow Mein</h3>
-			<ul>
-				<li>Plain</li>
-				<li>Chop Suey</li>
-				<li>Cashew</li>
-				<li>Subgum</li>
-				<li>Mushroom</li>
-				<li>Chicken</li>
-				<li>Chicken Subgum</li>
-				<li>Chicken Mushroom</li>
-				<li>Beef</li>
-				<li>Beef Subgum</li>
-				<li>Shrimp</li>
-				<li>Shrimp Subgum</li>
-				<li>Vegetable</li>
-				<li>Huie's Special</li>
-			</ul>
+			<section id="lo-mein">
+				<h3>Lo Mein</h3>
+				<ul>
+					<li>Roast Pork or Chicken</li>
+					<li>House</li>
+					<li>Beef</li>
+					<li>Shrimp</li>
+					<li>Vegetable</li>
+				</ul>
+			</section>
 
-			<h3>Lo Mein</h3>
-			<ul>
-				<li>Roast Pork or Chicken</li>
-				<li>House</li>
-				<li>Beef</li>
-				<li>Shrimp</li>
-				<li>Vegetable</li>
-			</ul>
+			<section id="vegetables">
+				<h3>Vegetables</h3>
+				<ul>
+					<li>Tofu with Mixed Vegetables</li>
+					<li>Tofu with Broccoli</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Tofu, Szechuan Style</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Broccoli with Garlic Sauce</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Vegetable Delight</li>
+					<li>Mock Duck with Vegetables</li>
+				</ul>
+			</section>
 
-			<h3>Vegetables</h3>
-			<ul>
-				<li>Tofu with Mixed Vegetables</li>
-				<li>Tofu with Broccoli</li>
-				<li>🌶 Tofu, Szechuan Style</li>
-				<li>🌶 Broccoli with Garlic Sauce</li>
-				<li>🌶 Vegetable Delight</li>
-				<li>Mock Duck with Vegetables</li>
-			</ul>
+			<section id="chicken">
+				<h3>Chicken</h3>
+				<ul>
+					<li>Chicken with Cashews or Almonds</li>
+					<li>Chicken with Vegetables</li>
+					<li>Chicken with Peapods</li>
+					<li>Chicken with Broccoli</li>
+					<li>Sweet & Sour Chicken</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Kung Bo Chicken</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Szechuan Chicken</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Garlic Chicken</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Curry Chicken</li>
+					<li>Sesame Chicken</li>
+					<li>Lemon Chicken</li>
+				</ul>
+			</section>
 
-			<h3>Chicken</h3>
-			<ul>
-				<li>Chicken with Cashews or Almonds</li>
-				<li>Chicken with Vegetables</li>
-				<li>Chicken with Peapods</li>
-				<li>Chicken with Broccoli</li>
-				<li>Sweet & Sour Chicken</li>
-				<li>🌶 Kung Bo Chicken</li>
-				<li>🌶 Szechuan Chicken</li>
-				<li>🌶 Garlic Chicken</li>
-				<li>🌶 Curry Chicken</li>
-				<li>Sesame Chicken</li>
-				<li>Lemon Chicken</li>
-			</ul>
+			<section id="pork">
+				<h3>Pork</h3>
+				<ul>
+					<li>Roast Pork with Vegetables</li>
+					<li>Roast Pork with Peapods</li>
+					<li>Roast Pork with Broccoli</li>
+					<li>Sweet & Sour Pork</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Szechuan Pork</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Kung Bo Pork</li>
+				</ul>
+			</section>
 
-			<h3>Pork</h3>
-			<ul>
-				<li>Roast Pork with Vegetables</li>
-				<li>Roast Pork with Peapods</li>
-				<li>Roast Pork with Broccoli</li>
-				<li>Sweet & Sour Pork</li>
-				<li>🌶 Szechuan Pork</li>
-				<li>🌶 Kung Bo Pork</li>
-			</ul>
+			<section id="beef">
+				<h3>Beef</h3>
+				<ul>
+					<li>Beef with Vegetables</li>
+					<li>Beef with Peapods</li>
+					<li>Beef with Broccoli</li>
+					<li>Pepper Steak with Onions</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Curry Beef</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Garlic Beef</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Szechuan Beef</li>
+				</ul>
+			</section>
 
-			<h3>Beef</h3>
-			<ul>
-				<li>Beef with Vegetables</li>
-				<li>Beef with Peapods</li>
-				<li>Beef with Broccoli</li>
-				<li>Pepper Steak with Onions</li>
-				<li>🌶 Curry Beef</li>
-				<li>🌶 Garlic Beef</li>
-				<li>🌶 Szechuan Beef</li>
-			</ul>
+			<section id="shrimp">
+				<h3>Shrimp</h3>
+				<ul>
+					<li>Shrimp with Cashews or Almonds</li>
+					<li>Shrimp with Peapods</li>
+					<li>Shrimp with Vegetables</li>
+					<li>Shrimp with Broccoli</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Szechuan Shrimp</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Garlic Shrimp</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Curry Shrimp</li>
+					<li><img class="pepper" src="pepper.svg" alt="Spicy"> Kung Bo Shrimp</li>
+				</ul>
+			</section>
 
-			<h3>Shrimp</h3>
-			<ul>
-				<li>Shrimp with Cashews or Almonds</li>
-				<li>Shrimp with Peapods</li>
-				<li>Shrimp with Vegetables</li>
-				<li>Shrimp with Broccoli</li>
-				<li>🌶 Szechuan Shrimp</li>
-				<li>🌶 Garlic Shrimp</li>
-				<li>🌶 Curry Shrimp</li>
-				<li>🌶 Kung Bo Shrimp</li>
-			</ul>
+			<section id="special-combo">
+				<h3>Special Combo</h3>
+				<p>
+					Served with Fried Rice, Egg Roll, or Egg Foo Young
+				</p>
 
-			<h3>Special Combo</h3>
-			<p>
-				Served with Fried Rice, Egg Roll, or Egg Foo Young
-			</p>
+				<ol>
+					<li>Plain Chow Mein</li>
+					<li>Chicken Chow Mein</li>
+					<li>Chicken Mushroom Chow Mein</li>
+					<li>Chicken Subgum Chow Mein</li>
+					<li>Chicken Egg Foo Young</li>
+					<li>Fried Chicken Wings</li>
+					<li>Sweet & Sour Pork</li>
+					<li>Sweet & Sour Chicken</li>
+					<li>Chicken with Broccoli</li>
+					<li>Beef with Broccoli</li>
+					<li>Pepper Steak with Onions</li>
+					<li>Roast Pork Lo Mein</li>
+				</ol>
+			</section>
 
-			<ol>
-				<li>Plain Chow Mein</li>
-				<li>Chicken Chow Mein</li>
-				<li>Chicken Mushroom Chow Mein</li>
-				<li>Chicken Subgum Chow Mein</li>
-				<li>Chicken Egg Foo Young</li>
-				<li>Fried Chicken Wings</li>
-				<li>Sweet & Sour Pork</li>
-				<li>Sweet & Sour Chicken</li>
-				<li>Chicken with Broccoli</li>
-				<li>Beef with Broccoli</li>
-				<li>Pepper Steak with Onions</li>
-				<li>Roast Pork Lo Mein</li>
-			</ol>
-
-			<h3>Beverages</h3>
-			<ul>
-				<li>Hot Tea</li>
-				<li>Soda</li>
-				<li>Bottled Water</li>
-			</ul>
-
-			<p>
-				<strong>🌶 = spicy</strong>
-			</p>
-		</section>
+			<section id="beverages">
+				<h3>Beverages</h3>
+				<ul>
+					<li>Hot Tea</li>
+					<li>Soda</li>
+					<li>Bottled Water</li>
+				</ul>
+			</section>
+		</div>
 	</main>
 
 	<footer>
-		<section>
-			<h2>Contact Information</h2>
-			<address>
-				📍 5358 Chicago Avenue South, Minneapolis, MN 55417</br>
-				☎️ <a href="tel:6128245354">(612) 824-5354</a>
-			</address>
-		</section>
-
-		<section>
-			<h2>Open Hours</h2>
-			<ul>
-				<li>
-					Monday–Friday: 11am–8:30pm
-				</li>
-				<li>
-					Saturday: 4am–9pm
-				</li>
-				<li>
-					Sunday: Closed
-				</li>
-			</ul>
-		</section>
-
-		<section>
-			<p>
-				This page is unaffiliated with the restaurant and was made by <a href="https://hisaac.net">Isaac
-					Halvorson</a>.
-			</p>
-			<p>
-				Last updated: <time datetime="2024-10-08">October 8, 2024</time>
-			</p>
-		</section>
+		<a href="#menu">Back to menu ↑</a>
+		<p>Huie’s is a local favorite in the Hale neighborhood of South Minneapolis.</p>
+		<p>This unofficial menu is unaffiliated with the restaurant and was made by <a href="https://hisaac.net">Isaac Halvorson</a>.</p>
+		<p>Menu last updated <time datetime="2024-10-08">October 8, 2024</time></p>
 	</footer>
 </body>
 
