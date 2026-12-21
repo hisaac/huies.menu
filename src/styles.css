@@ -41,12 +41,9 @@ header, h2, nav, .note, footer {
 	padding-block: clamp(1rem, 3vw, 2rem);
 }
 
-/* Let the paper show through the scanned menu illustration. */
 .masthead img {
 	width: 20%;
 	height: auto;
-	filter: grayscale(1) contrast(2.2);
-	mix-blend-mode: multiply;
 }
 
 .masthead img:last-child {
